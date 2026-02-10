@@ -1,0 +1,105 @@
+{
+    "Navbar": {
+        "features": "Features",
+        "howItWorks": "How it Works",
+        "support": "Support",
+        "download": "Download App"
+    },
+    "Hero": {
+        "badge": "#1 Habit Builder App",
+        "headlinePrefix": "Build Habits That",
+        "headlineSuffix": "Actually Stick.",
+        "subhead": "Waddle makes habit building fun with our scientifically-backed 21-day challenge. Join thousands of users achieving their goals today.",
+        "ctaPrimary": "Start Your Journey",
+        "ctaSecondary": "How it Works",
+        "noCreditCard": "No Credit Card Required",
+        "freeToStart": "Free to Start",
+        "streakSaved": "Streak Saved!",
+        "daysStrong": "21 Days Strong",
+        "newRecord": "New Record",
+        "youreOnFire": "You're on fire!"
+    },
+    "Features": {
+        "headingPrefix": "Why Choose",
+        "subhead": "Everything you need to build unbreakable habits and transform your life.",
+        "items": {
+            "challenge": {
+                "title": "21-Day Challenge",
+                "description": "Commit to a habit for 21 days. Our scientific approach ensures it sticks."
+            },
+            "ai": {
+                "title": "AI Habit Advisor",
+                "description": "Get personalized tips and modifications from our AI to keep you on track."
+            },
+            "valid": {
+                "title": "Valid Verification",
+                "description": "We verify your progress to ensure you're actually doing the work. No cheating!"
+            },
+            "analytics": {
+                "title": "Detailed Analytics",
+                "description": "Visualize your journey with beautiful charts and meaningful insights."
+            },
+            "rewards": {
+                "title": "Rewards & Badges",
+                "description": "Earn unique badges and rewards as you hit milestones and maintain streaks."
+            },
+            "motivation": {
+                "title": "Daily Motivation",
+                "description": "Receive daily quotes and encouragement tailored to your specific journey."
+            }
+        }
+    },
+    "HowItWorks": {
+        "headingPrefix": "Simple Steps to",
+        "headingSuffix": "Lasting Change",
+        "steps": {
+            "one": {
+                "title": "Choose Your Habit",
+                "description": "Select from our curated list or create your own custom habit to start your journey."
+            },
+            "two": {
+                "title": "Track Daily",
+                "description": "Check in every day. Our AI validates your progress and keeps you accountable."
+            },
+            "three": {
+                "title": "Complete the 21 Days",
+                "description": "Finish the challenge to lock in your new habit and earn exclusive rewards."
+            }
+        }
+    },
+    "DownloadCTA": {
+        "headlinePrefix": "Ready to Start Your",
+        "headlineSuffix": "Transformation?",
+        "subhead": "Download Waddle today and join the community of achievers building better habits.",
+        "appStore": "Download on the",
+        "googlePlay": "GET IT ON"
+    },
+    "Footer": {
+        "description": "The ultimate habit tracking companion designed to help you build better habits with valid 21-day challenges.",
+        "product": "Product",
+        "legal": "Legal",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "features": "Features",
+        "howItWorks": "How it Works",
+        "download": "Download App",
+        "rights": "All rights reserved."
+    },
+    "Support": {
+        "title": "How can we help?",
+        "subhead": "Got a question or need assistance with your 21-day challenge? We're here for you.",
+        "emailTitle": "Email Support",
+        "emailDesc": "Send us an email and we'll get back to you within 24 hours.",
+        "communityTitle": "Community",
+        "communityDesc": "Join our Discord community to chat with other Waddlers.",
+        "discordBtn": "Join Discord"
+    },
+    "Privacy": {
+        "title": "Privacy Policy",
+        "lastUpdated": "Last updated"
+    },
+    "Terms": {
+        "title": "Terms of Service",
+        "lastUpdated": "Last updated"
+    }
+}
